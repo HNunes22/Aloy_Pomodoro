@@ -1,13 +1,11 @@
+import { DefaultInput } from '../DefaultInput';
 import styles from './styles.module.css';
 
 export function Form() {
   return <form className={styles.form_home} action="">
 
     <div className={styles.formRow}>
-      <label htmlFor="taskName">
-        Task:
-      </label>
-      <input id="taskName" type="text" />
+      <DefaultInput id="taskName" type="text" labelText='Task:' title='Task Name' placeholder='Digite o nome da task'/>
     </div>
 
     <div className={styles.formRow}>
