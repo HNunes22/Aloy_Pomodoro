@@ -1,0 +1,18 @@
+.footerPomodoro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footerPomodoro a {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.footerPomodoro a:hover {
+  text-decoration: underline;
+  filter: brightness(80%);
+}

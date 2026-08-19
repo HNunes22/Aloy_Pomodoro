@@ -1,3 +1,6 @@
+import { CirclePlayIcon } from 'lucide-react';
+import { Button } from '../Button';
+import { Cycles } from '../Cycles';
 import { DefaultInput } from '../DefaultInput';
 import styles from './styles.module.css';
 
@@ -13,12 +16,11 @@ export function Form() {
     </div>
 
     <div className={styles.formRow}>
-      <p>Ciclos</p>
-      <p>0 0 0 1 1 1 0 1</p>
+      <Cycles />
     </div>
 
     <div className={styles.formRow}>
-      <button>Submit</button>
+      <Button icon={<CirclePlayIcon/>}></Button>
     </div>
   </form>
 }

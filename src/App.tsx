@@ -6,6 +6,7 @@ import { Logo } from './components/Logo';
 import { Menu } from './components/Menu';
 import { CountDown } from './components/CountDown';
 import { Form } from './components/Form';
+import { Footer } from './components/Footer';
 
 
 export function App() {
@@ -25,6 +26,10 @@ export function App() {
 
       <Container>
         <Form />
+      </Container>
+
+      <Container>
+        <Footer />
       </Container>
     </>
   );
