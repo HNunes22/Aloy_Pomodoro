@@ -1,7 +1,8 @@
 import './styles/themes.css';
 import './styles/global.css';
 import { Home } from './pages/Home';
-import { TaskContextProvider } from './contexts/TaskContext';
+import { TaskContextProvider } from './contexts/TaskContext/TaskContextProviderState';
+
 
 export function App() {
   return (
