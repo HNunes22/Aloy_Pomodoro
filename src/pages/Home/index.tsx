@@ -4,7 +4,9 @@ import { Form } from "../../components/Form";
 import { MainTemplate } from "../../templates/MainTemplate";
 
 
+
 export function Home() {
+
   return (
     <MainTemplate>
 

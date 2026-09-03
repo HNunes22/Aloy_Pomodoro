@@ -1,13 +1,12 @@
 import './styles/themes.css';
 import './styles/global.css';
-//import { Home } from './pages/Home';
-//import { NotFound } from './pages/NotFound';
-import { AboutPomodoro } from './pages/AboutPomodoro';
+import { Home } from './pages/Home';
+import { TaskContextProvider } from './contexts/TaskContext';
 
 export function App() {
   return (
-    <>
-      <AboutPomodoro />
-    </>
+    <TaskContextProvider>
+      <Home />
+    </TaskContextProvider>
   );
 }
