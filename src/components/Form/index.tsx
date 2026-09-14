@@ -1,4 +1,4 @@
-import { CirclePlayIcon } from 'lucide-react';
+import { CirclePlayIcon, StopCircleIcon } from 'lucide-react';
 import { Button } from '../Button';
 import { Cycles } from '../Cycles';
 import { DefaultInput } from '../DefaultInput';
@@ -58,8 +58,14 @@ export function Form() {
 
   return <form onSubmit={handleCreateNewTask} className={styles.form_home} action="">
     <div className={styles.formRow}>
-      <DefaultInput id="taskName" type="text" labelText='Task:' title='Task Name' placeholder='Digite o nome da task'
-      ref={taskNameInput}
+      <DefaultInput 
+        id="taskName" 
+        type="text" 
+        labelText='Task:' 
+        title='Task Name' 
+        placeholder='Digite o nome da task'
+        ref={taskNameInput}
+        disabled={!!state.activeTask}
       />
     </div>
 
@@ -74,7 +80,23 @@ export function Form() {
     )}
 
     <div className={styles.formRow}>
-      <Button icon={<CirclePlayIcon/>}></Button>
+      {!state.activeTask ? (
+      <Button 
+        aria-label='Start New Task'
+        title='Start New Task'
+        type="submit" 
+        icon={<CirclePlayIcon/>}>
+      </Button>
+      ) : (
+        <Button 
+        aria-label='Stop Task'
+        title='Stop Task'
+        type="button" 
+        color='red'
+        icon={<StopCircleIcon/>}>
+      </Button>
+      )}
+
     </div>
   </form>
 }
