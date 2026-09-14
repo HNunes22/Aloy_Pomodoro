@@ -8,9 +8,9 @@ export function Container({ children }: ContainerProps) {
   return (
     <div className={styles.container}>
       <div className={styles.content}>
-        <section>
-          <p>{children}</p>
-        </section>
+
+        {children}
+
       </div>
     </div>
   );
